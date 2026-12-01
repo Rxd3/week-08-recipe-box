@@ -1,0 +1,21 @@
+{
+  "command": [
+    "gh",
+    "run",
+    "list",
+    "--repo",
+    "Rxd3/week-08-recipe-box",
+    "--branch",
+    "main",
+    "--limit",
+    "1",
+    "--json",
+    "status,conclusion,url,headSha,updatedAt"
+  ],
+  "cwd": "C:\\Users\\Rasheed\\Downloads\\DDL\\DLL6-7-8\\week-08-recipe-box",
+  "started_utc": "2026-12-01T07:51:26.590542+00:00",
+  "finished_utc": "2026-12-01T07:51:27.562991+00:00",
+  "exit_code": 0,
+  "stdout": "[{\"conclusion\":\"success\",\"headSha\":\"5c8224b33973eab05f4ccc93a49a43839f04f788\",\"status\":\"completed\",\"updatedAt\":\"2026-12-01T07:50:03Z\",\"url\":\"https://github.com/Rxd3/week-08-recipe-box/actions/runs/46601589530\"}]\n",
+  "stderr": ""
+}
