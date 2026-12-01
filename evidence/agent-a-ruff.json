@@ -1,0 +1,16 @@
+{
+  "command": [
+    "C:/Users/Rasheed/Downloads/DDL/DLL6-7-8/week-08-recipe-box/.venv/Scripts/python.exe",
+    "-m",
+    "ruff",
+    "check",
+    "main.py",
+    "test_shopping_list.py"
+  ],
+  "cwd": "C:\\Users\\Rasheed\\Downloads\\DDL\\DLL6-7-8\\recipe-task-a",
+  "started_utc": "2026-12-01T07:35:42.719063+00:00",
+  "finished_utc": "2026-12-01T07:35:43.215482+00:00",
+  "exit_code": 0,
+  "stdout": "All checks passed!\n",
+  "stderr": ""
+}
