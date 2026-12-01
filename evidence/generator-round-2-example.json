@@ -1,0 +1,12 @@
+{
+  "command": [
+    "C:/Users/Rasheed/Downloads/DDL/DLL6-7-8/week-08-recipe-box/.venv/Scripts/python.exe",
+    "evidence/run_tag_example.py"
+  ],
+  "cwd": "C:\\Users\\Rasheed\\Downloads\\DDL\\DLL6-7-8\\recipe-task-b",
+  "started_utc": "2026-12-01T07:40:57.810734+00:00",
+  "finished_utc": "2026-12-01T07:40:58.784883+00:00",
+  "exit_code": 0,
+  "stdout": "{\n  \"started_utc\": \"2026-12-01T07:40:58.633960+00:00\",\n  \"finished_utc\": \"2026-12-01T07:40:58.725031+00:00\",\n  \"transport\": \"FastAPI TestClient; isolated temporary SQLite database\",\n  \"requests\": [\n    {\n      \"method\": \"POST\",\n      \"path\": \"/recipes\",\n      \"json\": {\n        \"title\": \"Toast\",\n        \"ingredients\": [\n          \"2 slices bread\",\n          \"10 g butter\"\n        ],\n        \"tags\": [\n          \"quick\",\n          \"breakfast\"\n        ]\n      },\n      \"status\": 200,\n      \"response\": {\n        \"id\": 1,\n        \"title\": \"Toast\",\n        \"ingredients\": [\n          \"2 slices bread\",\n          \"10 g butter\"\n        ],\n        \"tags\": [\n          \"quick\",\n          \"breakfast\"\n        ]\n      }\n    },\n    {\n      \"method\": \"GET\",\n      \"path\": \"/recipes?tag=breakfast\",\n      \"status\": 200,\n      \"response\": [\n        {\n          \"id\": 1,\n          \"title\": \"Toast\",\n          \"ingredients\": [\n            \"2 slices bread\",\n            \"10 g butter\"\n          ],\n          \"tags\": [\n            \"quick\",\n            \"breakfast\"\n          ]\n        }\n      ]\n    }\n  ]\n}\n",
+  "stderr": "C:\\Users\\Rasheed\\Downloads\\DDL\\DLL6-7-8\\week-08-recipe-box\\.venv\\Lib\\site-packages\\fastapi\\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n  from starlette.testclient import TestClient as TestClient  # noqa\n"
+}

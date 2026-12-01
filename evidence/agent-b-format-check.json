@@ -1,0 +1,16 @@
+{
+  "command": [
+    "C:/Users/Rasheed/Downloads/DDL/DLL6-7-8/week-08-recipe-box/.venv/Scripts/python.exe",
+    "-m",
+    "black",
+    "--check",
+    "main.py",
+    "test_tag_filter.py"
+  ],
+  "cwd": "C:\\Users\\Rasheed\\Downloads\\DDL\\DLL6-7-8\\recipe-task-b",
+  "started_utc": "2026-12-01T07:35:02.650863+00:00",
+  "finished_utc": "2026-12-01T07:35:03.167105+00:00",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "All done! \\u2728 \\U0001f370 \\u2728\n2 files would be left unchanged.\n"
+}
