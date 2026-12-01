@@ -1,0 +1,14 @@
+{
+  "command": [
+    "git",
+    "worktree",
+    "list",
+    "--porcelain"
+  ],
+  "cwd": "C:\\Users\\Rasheed\\Downloads\\DDL\\DLL6-7-8\\week-08-recipe-box",
+  "started_utc": "2026-12-01T07:45:09.767791+00:00",
+  "finished_utc": "2026-12-01T07:45:09.838645+00:00",
+  "exit_code": 0,
+  "stdout": "worktree C:/Users/Rasheed/Downloads/DDL/DLL6-7-8/week-08-recipe-box\nHEAD e1f07f5856286570bd0a377b7e93df3f3f568e02\nbranch refs/heads/main\n\nworktree C:/Users/Rasheed/Downloads/DDL/DLL6-7-8/recipe-task-a\nHEAD 8893f7c42bd03757f44198eb9d7fb30dcecef21f\nbranch refs/heads/task-a\n\nworktree C:/Users/Rasheed/Downloads/DDL/DLL6-7-8/recipe-task-b\nHEAD 08c3479ee482c63e60549b2a35d3eea2e35a03a4\nbranch refs/heads/task-b\n\n",
+  "stderr": ""
+}

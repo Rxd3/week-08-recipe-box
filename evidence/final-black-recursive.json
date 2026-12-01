@@ -1,0 +1,15 @@
+{
+  "command": [
+    "week-08-recipe-box/.venv/Scripts/python.exe",
+    "-m",
+    "black",
+    "--check",
+    "."
+  ],
+  "cwd": "C:\\Users\\Rasheed\\Downloads\\DDL\\DLL6-7-8\\week-08-recipe-box",
+  "started_utc": "2026-12-01T07:49:36.362563+00:00",
+  "finished_utc": "2026-12-01T07:49:36.870653+00:00",
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "All done! \\u2728 \\U0001f370 \\u2728\n5 files would be left unchanged.\n"
+}

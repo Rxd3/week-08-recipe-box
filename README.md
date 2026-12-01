@@ -13,6 +13,7 @@ uvicorn main:app --reload   # http://localhost:8000  (UI at /, docs at /docs)
 ## Endpoints
 - `POST /recipes` `{ "title": ..., "ingredients": [...], "tags": [...] }`
 - `GET /recipes`, `GET /recipes/{id}`
+- `GET /shopping-list?ids=1,2,3` (exact ingredient deduplication; see [contract](docs/shopping-list.md))
 
 `GET /recipes?tag=breakfast` returns recipes containing the exact tag `breakfast`.
 Matching is case-sensitive and checks the whole tag: `Breakfast` and
