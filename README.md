@@ -21,6 +21,25 @@ Matching is case-sensitive and checks the whole tag: `Breakfast` and
 `[]`. Both filtered and unfiltered lists retain the complete recipe objects
 (`id`, `title`, `ingredients`, and `tags`) in ascending `id` order.
 
+With the app running at `http://localhost:8000`, run this PowerShell example to
+create a recipe and retrieve breakfast recipes with their ingredients:
+
+```powershell
+$recipeBody = @{
+    title = "Toast"
+    ingredients = @("2 slices bread", "10 g butter")
+    tags = @("quick", "breakfast")
+} | ConvertTo-Json
+Invoke-RestMethod -Uri "http://localhost:8000/recipes" -Method Post `
+    -ContentType "application/json" -Body $recipeBody
+Invoke-RestMethod -Uri "http://localhost:8000/recipes?tag=breakfast" |
+    ConvertTo-Json -Depth 5
+```
+
+The filtered response includes the new Toast recipe with both ingredients.
+Preexisting recipes with the `breakfast` tag may also be returned. Each run
+creates a new recipe.
+
 Filtering currently loads and decodes every recipe before checking its tags, so
 each request takes O(all stored recipe data) work. This keeps the tiny starter
 portable across SQLite installations without requiring JSON extensions. For a

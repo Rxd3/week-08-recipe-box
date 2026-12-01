@@ -8,14 +8,19 @@ from main import app
 client = TestClient(app)
 
 
-def add_recipe(title, tags):
-    response = client.post("/recipes", json={"title": title, "tags": tags})
+def add_recipe(title, tags, ingredients=None):
+    response = client.post(
+        "/recipes",
+        json={"title": title, "tags": tags, "ingredients": ingredients or []},
+    )
     assert response.status_code == 200
     return response.json()
 
 
 def test_tag_filter_matches_whole_tags_and_preserves_order_and_shape():
-    first = add_recipe("Toast", ["quick", "breakfast"])
+    first = add_recipe(
+        "Toast", ["quick", "breakfast"], ["2 slices bread", "10 g butter"]
+    )
     add_recipe("Brunch", ["late-breakfast"])
     add_recipe("Breakfast bowl", ["breakfast-time"])
     second = add_recipe("Pancakes", ["breakfast", "sweet"])

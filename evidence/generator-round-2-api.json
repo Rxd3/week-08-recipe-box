@@ -1,0 +1,54 @@
+{
+  "started_utc": "2026-12-01T07:40:58.633960+00:00",
+  "finished_utc": "2026-12-01T07:40:58.725031+00:00",
+  "transport": "FastAPI TestClient; isolated temporary SQLite database",
+  "requests": [
+    {
+      "method": "POST",
+      "path": "/recipes",
+      "json": {
+        "title": "Toast",
+        "ingredients": [
+          "2 slices bread",
+          "10 g butter"
+        ],
+        "tags": [
+          "quick",
+          "breakfast"
+        ]
+      },
+      "status": 200,
+      "response": {
+        "id": 1,
+        "title": "Toast",
+        "ingredients": [
+          "2 slices bread",
+          "10 g butter"
+        ],
+        "tags": [
+          "quick",
+          "breakfast"
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/recipes?tag=breakfast",
+      "status": 200,
+      "response": [
+        {
+          "id": 1,
+          "title": "Toast",
+          "ingredients": [
+            "2 slices bread",
+            "10 g butter"
+          ],
+          "tags": [
+            "quick",
+            "breakfast"
+          ]
+        }
+      ]
+    }
+  ]
+}
